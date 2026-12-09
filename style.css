@@ -1451,7 +1451,7 @@ Primary use:	Showcase Portfolio
 	}
 	
 	#ball i.arrow-icon {
-		border: solid #eee;
+		border: solid #F2EFE8;
 		border-width: 3px 3px 0px 0px;
 		box-sizing:border-box;
 		display: block;
@@ -1474,7 +1474,7 @@ Primary use:	Showcase Portfolio
 		height:3px;
 		top:8px;
 	  	left:-8px;
-		background-color:#eee;
+		background-color:#F2EFE8;
 		transform: rotate(-45deg);
   		-webkit-transform: rotate(-45deg);
 	}

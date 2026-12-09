@@ -1,0 +1,172 @@
+/* Sarah Ahlf – eigene Anpassungen (getrennt vom Theme) */
+
+/* Startseite: Headline etwas kleiner, letzte Zeile weniger eingerückt */
+@media only screen and (min-width: 1025px) {
+	.uppercase-text .indent-title .hero-title {
+		font-size: 8vw;
+		line-height: 8.2vw;
+	}
+	.indent-title .hero-title span:last-child {
+		left: 22vw;
+	}
+	.indent-title .hero-subtitle-wrapper {
+		max-width: 20vw;
+	}
+}
+
+/* About: Titel wie auf Kontakt, Porträt groß rechts, unten angeschnitten bis zum Scrollen */
+@media only screen and (min-width: 1025px) {
+	#hero.about-hero {
+		padding-bottom: calc(210px + 13vw);
+	}
+	.hero-portrait {
+		position: absolute;
+		right: 7vw;
+		top: 190px;
+		width: 37vw;
+		height: 46vw;
+		object-fit: cover;
+		object-position: center 30%;
+		border-radius: 16px;
+		box-shadow: 0 30px 80px rgba(43, 43, 43, 0.14);
+		z-index: 1;
+	}
+
+}
+@media only screen and (max-width: 1024px) {
+	.hero-portrait {
+		display: block;
+		width: 70%;
+		height: auto;
+		aspect-ratio: 4 / 5;
+		object-fit: cover;
+		border-radius: 16px;
+		margin: 120px 0 0 20px;
+	}
+}
+
+/* Kontakt: Formular */
+.sa-form {
+	display: grid;
+	grid-template-columns: 1fr 1fr;
+	gap: 36px 40px;
+	margin-top: 80px;
+}
+.sa-form .sa-full { grid-column: 1 / -1; }
+.sa-form label {
+	display: block;
+	font-size: 12px;
+	letter-spacing: 0.08em;
+	text-transform: uppercase;
+	color: #5A574F;
+	margin-bottom: 10px;
+}
+.sa-form input,
+.sa-form select,
+.sa-form textarea {
+	width: 100%;
+	box-sizing: border-box;
+	background: transparent;
+	border: none;
+	border-bottom: 1px solid rgba(43, 43, 43, 0.35);
+	border-radius: 0;
+	padding: 10px 0;
+	font-size: 18px;
+	color: #222;
+	font-family: inherit;
+	text-transform: none;
+	-webkit-appearance: none;
+	appearance: none;
+}
+.sa-form textarea { min-height: 140px; resize: vertical; }
+.sa-form input:focus,
+.sa-form select:focus,
+.sa-form textarea:focus {
+	outline: none;
+	border-bottom-color: #222;
+}
+.sa-form select {
+	background-image: linear-gradient(45deg, transparent 50%, #222 50%), linear-gradient(135deg, #222 50%, transparent 50%);
+	background-position: calc(100% - 12px) 22px, calc(100% - 6px) 22px;
+	background-size: 6px 6px;
+	background-repeat: no-repeat;
+	cursor: pointer;
+}
+.sa-form button {
+	justify-self: start;
+	background: #222;
+	color: #F2EFE8;
+	border: none;
+	border-radius: 40px;
+	padding: 18px 34px;
+	font-size: 13px;
+	letter-spacing: 0.1em;
+	text-transform: uppercase;
+	cursor: pointer;
+	font-family: inherit;
+}
+.sa-form button:hover { background: #000; }
+.sa-form .sa-hint {
+	font-size: 13px;
+	color: #5A574F;
+	text-transform: none;
+	margin: 0;
+	align-self: center;
+}
+@media only screen and (max-width: 767px) {
+	.sa-form { grid-template-columns: 1fr; }
+}
+
+/* Leistungen: Collage rückt näher an den Titel */
+.hero-below-caption #hero.has-image.leistungen-hero #hero-caption {
+	height: 56vh;
+}
+
+/* Mobile Navigation: Projekte ist ein normaler Link, Unterpunkte immer sichtbar */
+@media only screen and (max-width: 1025px) {
+	.flexnav .touch-button {
+		display: none !important;
+	}
+	.flexnav li.item-with-ul > ul {
+		display: block !important;
+		height: auto !important;
+		opacity: 1 !important;
+	}
+}
+
+/* Mobile Feinschliff */
+@media only screen and (max-width: 767px) {
+	.hero-title,
+	.uppercase-text .hero-title {
+		font-size: 10vw !important;
+		line-height: 10.6vw !important;
+	}
+	.indent-title .hero-title span:last-child {
+		left: 0 !important;
+	}
+	.next-project-wrap .next-hero-title {
+		font-size: 10vw !important;
+		line-height: 10.6vw !important;
+	}
+	#hero.about-hero #hero-styles {
+		display: flex;
+		flex-direction: column;
+	}
+	#hero.about-hero #hero-caption {
+		order: 1;
+		height: auto !important;
+		padding-bottom: 0 !important;
+	}
+	#hero.about-hero #hero-footer {
+		order: 2;
+		position: relative !important;
+		bottom: auto !important;
+		margin-top: 40px;
+	}
+	#hero.about-hero .hero-portrait {
+		order: 3;
+		width: calc(100% - 40px);
+		max-width: 360px;
+		margin: 30px 20px 0 20px;
+	}
+}
