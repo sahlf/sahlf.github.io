@@ -170,3 +170,43 @@
 		margin: 30px 20px 0 20px;
 	}
 }
+
+/* Ahead Motion */
+.sa-motion-head {
+	display: flex;
+	justify-content: space-between;
+	align-items: flex-end;
+	gap: 40px;
+	margin-bottom: 40px;
+}
+.sa-motion-head h5 { margin: 0; }
+.sa-motion-head p { max-width: 520px; margin: 0; }
+.sa-motion-grid {
+	display: grid;
+	grid-template-columns: repeat(5, minmax(0, 1fr));
+	gap: 20px;
+}
+.sa-motion-item {
+	aspect-ratio: 9 / 16;
+	border-radius: 16px;
+	overflow: hidden;
+	background: #E6E1D6;
+	box-shadow: 0 24px 60px rgba(43, 43, 43, 0.10);
+}
+.sa-motion-item video {
+	display: block;
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+}
+@media only screen and (max-width: 1024px) {
+	.sa-motion-head { flex-direction: column; align-items: flex-start; gap: 16px; }
+	.sa-motion-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+@media only screen and (max-width: 767px) {
+	.sa-motion-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+	.sa-motion-item { border-radius: 12px; }
+}
+@media only screen and (max-width: 767px) {
+	.sa-motion-item:nth-child(5) { display: none; }
+}
