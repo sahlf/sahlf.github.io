@@ -144,6 +144,8 @@
 	.indent-title .hero-title span:last-child {
 		left: 0 !important;
 	}
+	.next-hero-title,
+	.uppercase-text .next-hero-title,
 	.next-project-wrap .next-hero-title {
 		font-size: 10vw !important;
 		line-height: 10.6vw !important;
@@ -209,4 +211,13 @@
 }
 @media only screen and (max-width: 767px) {
 	.sa-motion-item:nth-child(5) { display: none; }
+}
+
+/* Mobile Hero: Hochformat-Bilder statt 16:9-Querformat */
+@media only screen and (max-width: 767px) {
+	#hero-bg-image[style*="/ahead-health/"], .next-project-image-bg[style*="/ahead-health/"] { background-image: url(/images/projects/ahead-health/ahead-health-hero-mobile-sarah-ahlf.jpg) !important; }
+	#hero-bg-image[style*="/cashmosphere/"], .next-project-image-bg[style*="/cashmosphere/"] { background-image: url(/images/projects/cashmosphere/cashmosphere-hero-mobile-sarah-ahlf.jpg) !important; }
+	#hero-bg-image[style*="/pawpow/"], .next-project-image-bg[style*="/pawpow/"] { background-image: url(/images/projects/pawpow/pawpow-hero-mobile-sarah-ahlf.jpg) !important; }
+	#hero-bg-image[style*="/nani-berlin/"], .next-project-image-bg[style*="/nani-berlin/"] { background-image: url(/images/projects/nani-berlin/nani-berlin-hero-mobile-sarah-ahlf.jpg) !important; }
+	#hero-bg-image[style*="/elisabeth-bertelmann/"], .next-project-image-bg[style*="/elisabeth-bertelmann/"] { background-image: url(/images/projects/elisabeth-bertelmann/elisabeth-bertelmann-hero-mobile-sarah-ahlf.jpg) !important; }
 }

@@ -4,6 +4,9 @@
   {% include head.html %}
 
 	<body class="hidden hidden-ball hero-below-caption smooth-scroll uppercase-text" data-primary-color="#999">
+	<script>/* Touch-Geräte: natives Scrollen statt JS-Smooth-Scroll */
+	if (window.matchMedia('(hover: none) and (pointer: coarse)').matches || window.innerWidth < 1025) { document.body.classList.remove('smooth-scroll'); }
+	</script>
 
     {% include header.html %}
 
